@@ -3,13 +3,13 @@ type = fancymenu_layout
 layout-meta {
   identifier = teleport
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1761045101969
+  last_edited_time = 1763847125204
   is_enabled = true
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:41313e66-5d37-4bb6-af6b-c48635fe44fb-1761045000838] = [groups:][instances:]
+  [loading_requirement_container_meta:8ff4370c-1f4f-4266-8c39-aea8e87bafa4-1763847055735] = [groups:][instances:]
 }
 
 customization {
@@ -34,72 +34,6 @@ scroll_list_customization {
 }
 
 layout_action_executable_blocks {
-}
-
-element {
-  interactable = true
-  source = |||%n%;;{"placeholder":"getvariable","values":{"name":"player_1_colour"}}{"placeholder":"getvariable","values":{"name":"player_1_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_2_colour"}}{"placeholder":"getvariable","values":{"name":"player_2_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_3_colour"}}{"placeholder":"getvariable","values":{"name":"player_3_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_4_colour"}}{"placeholder":"getvariable","values":{"name":"player_4_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_5_colour"}}{"placeholder":"getvariable","values":{"name":"player_5_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_6_colour"}}{"placeholder":"getvariable","values":{"name":"player_6_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_7_colour"}}{"placeholder":"getvariable","values":{"name":"player_7_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_8_colour"}}{"placeholder":"getvariable","values":{"name":"player_8_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_9_colour"}}{"placeholder":"getvariable","values":{"name":"player_9_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_10_colour"}}{"placeholder":"getvariable","values":{"name":"player_10_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_11_colour"}}{"placeholder":"getvariable","values":{"name":"player_11_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_12_colour"}}{"placeholder":"getvariable","values":{"name":"player_12_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_13_colour"}}{"placeholder":"getvariable","values":{"name":"player_13_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_14_colour"}}{"placeholder":"getvariable","values":{"name":"player_14_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_15_colour"}}{"placeholder":"getvariable","values":{"name":"player_15_username"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_16_colour"}}{"placeholder":"getvariable","values":{"name":"player_16_username"}};;%n%|||%n%
-  source_mode = direct
-  shadow = true
-  scale = 1.0
-  base_color = #FFFFFFFF
-  text_border = 2
-  line_spacing = 2
-  enable_scrolling = false
-  auto_line_wrapping = true
-  remove_html_breaks = true
-  code_block_single_color = #737373FF
-  code_block_multi_color = #565656FF
-  headline_line_color = #A9A9A9FF
-  separation_line_color = #A9A9A9FF
-  hyperlink_color = #0771FCFF
-  quote_color = #818181FF
-  quote_indent = 8.0
-  quote_italic = false
-  bullet_list_dot_color = #A9A9A9FF
-  bullet_list_indent = 8.0
-  bullet_list_spacing = 3.0
-  parse_markdown = true
-  table_show_header = true
-  table_alternate_row_colors = true
-  table_line_color = #787878FF
-  table_header_background_color = #323232FF
-  table_row_background_color = #282828FF
-  table_alternate_row_color = #3C3C3CFF
-  table_line_thickness = 1.0
-  table_cell_padding = 8.0
-  table_margin = 4.0
-  element_type = text_v2
-  instance_identifier = 2bc52add-3c90-433f-951f-e43a07fe042c-1759779442147
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in_v2 = no_fading
-  fade_in_speed = 1.0
-  fade_out = no_fading
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1011
-  sticky_anchor = false
-  anchor_point = mid-centered
-  x = 173
-  y = -93
-  width = 102
-  height = 180
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = 19ed15ba-933a-4cf3-ba0a-5be7b4889e7a-1757597111103
-  [loading_requirement_container_meta:19ed15ba-933a-4cf3-ba0a-5be7b4889e7a-1757597111103] = [groups:][instances:]
-  enable_parallax = false
-  parallax_intensity_v2 = 0.5
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  in_editor_color = #FFC800FF
-  layer_hidden_in_editor = false
 }
 
 element {
@@ -138,11 +72,11 @@ element {
   base_opacity = 1.0
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1011
+  auto_sizing_base_screen_height = 1080
   sticky_anchor = false
   anchor_point = mid-centered
   x = 7
-  y = -93
+  y = -102
   width = 116
   height = 20
   stretch_x = false
@@ -265,7 +199,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 90
+  x = 81
   y = 81
   width = 95
   height = 20
@@ -323,7 +257,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 90
+  x = 81
   y = -19
   width = 20
   height = 20
@@ -381,7 +315,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 115
+  x = 106
   y = -19
   width = 20
   height = 20
@@ -439,7 +373,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 140
+  x = 131
   y = -19
   width = 20
   height = 20
@@ -497,7 +431,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 90
+  x = 81
   y = 6
   width = 20
   height = 20
@@ -555,7 +489,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 115
+  x = 106
   y = 6
   width = 20
   height = 20
@@ -613,7 +547,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 140
+  x = 131
   y = 6
   width = 20
   height = 20
@@ -671,7 +605,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 165
+  x = 156
   y = 6
   width = 20
   height = 20
@@ -729,7 +663,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 90
+  x = 81
   y = 31
   width = 20
   height = 20
@@ -787,7 +721,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 115
+  x = 106
   y = 31
   width = 20
   height = 20
@@ -845,7 +779,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 140
+  x = 131
   y = 31
   width = 20
   height = 20
@@ -903,7 +837,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 165
+  x = 156
   y = 31
   width = 20
   height = 20
@@ -961,7 +895,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 90
+  x = 81
   y = 56
   width = 20
   height = 20
@@ -1019,7 +953,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 115
+  x = 106
   y = 56
   width = 20
   height = 20
@@ -1077,7 +1011,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 140
+  x = 131
   y = 56
   width = 20
   height = 20
@@ -1135,7 +1069,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 165
+  x = 156
   y = 56
   width = 20
   height = 20
@@ -1201,7 +1135,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 94
+  x = 85
   y = -51
   width = 87
   height = 27
@@ -1267,7 +1201,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -128
+  x = -119
   y = -50
   width = 85
   height = 27
@@ -1325,7 +1259,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -133
+  x = -124
   y = 81
   width = 95
   height = 20
@@ -1387,7 +1321,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -133
+  x = -124
   y = -19
   width = 20
   height = 20
@@ -1445,7 +1379,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -108
+  x = -99
   y = -19
   width = 20
   height = 20
@@ -1503,7 +1437,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -83
+  x = -74
   y = -19
   width = 20
   height = 20
@@ -1561,7 +1495,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -58
+  x = -49
   y = -19
   width = 20
   height = 20
@@ -1619,7 +1553,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -133
+  x = -124
   y = 6
   width = 20
   height = 20
@@ -1677,7 +1611,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -108
+  x = -99
   y = 6
   width = 20
   height = 20
@@ -1735,7 +1669,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -83
+  x = -74
   y = 6
   width = 20
   height = 20
@@ -1793,7 +1727,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -58
+  x = -49
   y = 6
   width = 20
   height = 20
@@ -1851,7 +1785,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -133
+  x = -124
   y = 31
   width = 20
   height = 20
@@ -1909,7 +1843,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -108
+  x = -99
   y = 31
   width = 20
   height = 20
@@ -1967,7 +1901,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -83
+  x = -74
   y = 31
   width = 20
   height = 20
@@ -2025,7 +1959,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -58
+  x = -49
   y = 31
   width = 20
   height = 20
@@ -2083,7 +2017,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -133
+  x = -124
   y = 56
   width = 20
   height = 20
@@ -2141,7 +2075,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -108
+  x = -99
   y = 56
   width = 20
   height = 20
@@ -2199,7 +2133,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -83
+  x = -74
   y = 56
   width = 20
   height = 20
@@ -2257,7 +2191,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -58
+  x = -49
   y = 56
   width = 20
   height = 20
@@ -2323,7 +2257,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -236
+  x = -220
   y = -50
   width = 85
   height = 27
@@ -2381,7 +2315,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -241
+  x = -225
   y = 81
   width = 95
   height = 20
@@ -2439,7 +2373,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -241
+  x = -225
   y = -19
   width = 20
   height = 20
@@ -2497,7 +2431,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -216
+  x = -200
   y = -19
   width = 20
   height = 20
@@ -2555,7 +2489,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -191
+  x = -175
   y = -19
   width = 20
   height = 20
@@ -2613,7 +2547,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 165
+  x = 156
   y = -19
   width = 20
   height = 20
@@ -2671,7 +2605,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -166
+  x = -150
   y = -19
   width = 20
   height = 20
@@ -2729,7 +2663,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -241
+  x = -225
   y = 6
   width = 20
   height = 20
@@ -2787,7 +2721,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -216
+  x = -200
   y = 6
   width = 20
   height = 20
@@ -2845,7 +2779,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -191
+  x = -175
   y = 6
   width = 20
   height = 20
@@ -2903,7 +2837,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -166
+  x = -150
   y = 6
   width = 20
   height = 20
@@ -2961,7 +2895,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -241
+  x = -225
   y = 31
   width = 20
   height = 20
@@ -3019,7 +2953,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -216
+  x = -200
   y = 31
   width = 20
   height = 20
@@ -3077,7 +3011,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -191
+  x = -175
   y = 31
   width = 20
   height = 20
@@ -3135,7 +3069,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -166
+  x = -150
   y = 31
   width = 20
   height = 20
@@ -3193,7 +3127,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -241
+  x = -225
   y = 56
   width = 20
   height = 20
@@ -3251,7 +3185,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -216
+  x = -200
   y = 56
   width = 20
   height = 20
@@ -3309,7 +3243,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -191
+  x = -175
   y = 56
   width = 20
   height = 20
@@ -3367,7 +3301,7 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -166
+  x = -150
   y = 56
   width = 20
   height = 20
@@ -3537,11 +3471,11 @@ element {
   base_opacity = 1.0
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1011
+  auto_sizing_base_screen_height = 1080
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 205
-  y = -113
+  x = -52
+  y = -75
   width = 105
   height = 20
   stretch_x = false
@@ -3602,72 +3536,6 @@ element {
 }
 
 element {
-  button_element_executable_block_identifier = e9e9109a-4cb5-4cf9-8e39-a300874be378-1758476350175
-  [executable_action_instance:95aec7c7-1abf-461d-a61a-4a8b34c07a63-1758476543775][action_type:sendmessage] = /scoreboard players set #fm_colours_on temp 0
-  [executable_action_instance:ec3cc013-1098-42fa-a923-68e8c837a195-1758477682701][action_type:set_variable] = fm_colours_on:0
-  [executable_block:d55b8e64-4908-4918-af12-389c6d7d6823-1758476475341][type:if] = [executables:95aec7c7-1abf-461d-a61a-4a8b34c07a63-1758476543775;ec3cc013-1098-42fa-a923-68e8c837a195-1758477682701;][appended:d0a4c57d-6b9b-4fbd-a961-546777585659-1758476541742]
-  [executable_action_instance:a6489e66-e197-4b84-a720-9978a8d53be7-1758476581258][action_type:sendmessage] = /scoreboard players set #fm_colours_on temp 1
-  [executable_action_instance:3e878b26-0b4e-40de-9c24-9223e695a2be-1758477710201][action_type:set_variable] = fm_colours_on:1
-  [executable_block:d0a4c57d-6b9b-4fbd-a961-546777585659-1758476541742][type:else] = [executables:a6489e66-e197-4b84-a720-9978a8d53be7-1758476581258;3e878b26-0b4e-40de-9c24-9223e695a2be-1758477710201;]
-  [if_executable_block_body:d55b8e64-4908-4918-af12-389c6d7d6823-1758476475341] = 9a4cb9ae-cf0a-4601-b815-87b5c781a7ce-1758476410906
-  [loading_requirement_container_meta:9a4cb9ae-cf0a-4601-b815-87b5c781a7ce-1758476410906] = [groups:][instances:df712909-a93f-4197-825d-c382e9cc1e01-1758476412228;]
-  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:df712909-a93f-4197-825d-c382e9cc1e01-1758476412228] = ["mode":"equals","number":"{"placeholder":"getvariable","values":{"name":"fm_colours_on"}}","compare_with":"1"]$
-  [executable_action_instance:b87ca507-381e-495c-acab-ccdc3e9654fb-1758477797351][action_type:sendmessage] = /function players:fm_colours/fmv_colours_set
-  [executable_block:e9e9109a-4cb5-4cf9-8e39-a300874be378-1758476350175][type:generic] = [executables:d55b8e64-4908-4918-af12-389c6d7d6823-1758476475341;b87ca507-381e-495c-acab-ccdc3e9654fb-1758477797351;]
-  restartbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  label = Toggle Colours
-  navigatable = true
-  widget_active_state_requirement_container_identifier = cc0857e1-6ed2-489b-b1b5-d7154a14504a-1758476350175
-  [loading_requirement_container_meta:cc0857e1-6ed2-489b-b1b5-d7154a14504a-1758476350175] = [groups:][instances:]
-  is_template = false
-  template_apply_width = false
-  template_apply_height = false
-  template_apply_posx = false
-  template_apply_posy = false
-  template_apply_opacity = false
-  template_apply_visibility = false
-  template_apply_label = false
-  template_share_with = buttons
-  nine_slice_slider_handle = false
-  nine_slice_slider_handle_border_x = 5
-  nine_slice_slider_handle_border_y = 5
-  element_type = custom_button
-  instance_identifier = 83ad7635-490d-4ff5-a3ee-7684d36c7c3f-1758477862902
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in_v2 = no_fading
-  fade_in_speed = 1.0
-  fade_out = no_fading
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1011
-  sticky_anchor = false
-  anchor_point = mid-centered
-  x = 221
-  y = 90
-  width = 85
-  height = 20
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = 462a05cf-edfe-4ddf-a5ad-573c2d68b34b-1758476350175
-  [loading_requirement_container_meta:462a05cf-edfe-4ddf-a5ad-573c2d68b34b-1758476350175] = [groups:][instances:]
-  enable_parallax = false
-  parallax_intensity_v2 = 0.5
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  in_editor_color = #FFC800FF
-  layer_hidden_in_editor = false
-}
-
-element {
   button_element_executable_block_identifier = 2e378347-eccb-4be7-81b1-be727c205863-1759370595829
   [executable_action_instance:a96cf25b-e343-471e-8cea-cf121b305234-1759370702086][action_type:opengui] = storyteller_booth
   [executable_block:2e378347-eccb-4be7-81b1-be727c205863-1759370595829][type:generic] = [executables:a96cf25b-e343-471e-8cea-cf121b305234-1759370702086;]
@@ -3702,11 +3570,11 @@ element {
   base_opacity = 1.0
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1011
+  auto_sizing_base_screen_height = 1080
   sticky_anchor = false
   anchor_point = mid-centered
   x = -106
-  y = -93
+  y = -102
   width = 100
   height = 20
   stretch_x = false
@@ -4686,7 +4554,73 @@ element {
   table_cell_padding = 8.0
   table_margin = 4.0
   element_type = text_v2
-  instance_identifier = 7224d686-2bf7-4b21-aefe-fc6995628c4f-1759779442148
+  instance_identifier = bb74e201-c210-4a64-b11a-38db51f55930-1762002534000
+  appearance_delay = no_delay
+  appearance_delay_seconds = 1.0
+  fade_in_v2 = no_fading
+  fade_in_speed = 1.0
+  fade_out = no_fading
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1080
+  sticky_anchor = false
+  anchor_point = mid-right
+  x = -30
+  y = -93
+  width = 28
+  height = 180
+  stretch_x = false
+  stretch_y = false
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = c7e17df7-1536-4762-9dda-37dc77e02963-1757601817078
+  [loading_requirement_container_meta:c7e17df7-1536-4762-9dda-37dc77e02963-1757601817078] = [groups:][instances:]
+  enable_parallax = false
+  parallax_intensity_v2 = 0.5
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  in_editor_color = #FFC800FF
+  layer_hidden_in_editor = false
+}
+
+element {
+  interactable = true
+  source = |||%n%;;{"placeholder":"getvariable","values":{"name":"player_1_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_1_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_1_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_1_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_2_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_2_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_2_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_2_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_3_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_3_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_3_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_3_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_4_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_4_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_4_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_4_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_5_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_5_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_5_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_5_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_6_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_6_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_6_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_6_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_7_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_7_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_7_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_7_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_8_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_8_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_8_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_8_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_9_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_9_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_9_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_9_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_10_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_10_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_10_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_10_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_11_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_11_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_11_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_11_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_12_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_12_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_12_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_12_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_13_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_13_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_13_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_13_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_14_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_14_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_14_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_14_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_15_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_15_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_15_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_15_username"}}"}}"}};;%n%;;{"placeholder":"getvariable","values":{"name":"player_16_colour"}}{"placeholder":"switch_case","values":{"value":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_16_username"}}"}}","cases":":{"placeholder":"getvariable","values":{"name":"player_16_username"}}","default":"{"placeholder":"namerscoreboards_nickname","values":{"username":"{"placeholder":"getvariable","values":{"name":"player_16_username"}}"}}"}};;%n%|||
+  source_mode = direct
+  shadow = true
+  scale = 1.0
+  base_color = #FFFFFFFF
+  text_border = 2
+  line_spacing = 2
+  enable_scrolling = true
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  code_block_single_color = #737373FF
+  code_block_multi_color = #565656FF
+  headline_line_color = #A9A9A9FF
+  separation_line_color = #A9A9A9FF
+  hyperlink_color = #0771FCFF
+  quote_color = #818181FF
+  quote_indent = 8.0
+  quote_italic = false
+  bullet_list_dot_color = #A9A9A9FF
+  bullet_list_indent = 8.0
+  bullet_list_spacing = 3.0
+  parse_markdown = true
+  table_show_header = true
+  table_alternate_row_colors = true
+  table_line_color = #787878FF
+  table_header_background_color = #323232FF
+  table_row_background_color = #282828FF
+  table_alternate_row_color = #3C3C3CFF
+  table_line_thickness = 1.0
+  table_cell_padding = 8.0
+  table_margin = 4.0
+  element_type = text_v2
+  instance_identifier = 16fc75c4-fa44-4843-b614-2f18ba61b7dc-1763847062502
   appearance_delay = no_delay
   appearance_delay_seconds = 1.0
   fade_in_v2 = no_fading
@@ -4699,15 +4633,15 @@ element {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = mid-centered
-  x = 274
+  x = 156
   y = -93
-  width = 33
-  height = 180
+  width = 137
+  height = 195
   stretch_x = false
   stretch_y = false
   stay_on_screen = true
-  element_loading_requirement_container_identifier = c7e17df7-1536-4762-9dda-37dc77e02963-1757601817078
-  [loading_requirement_container_meta:c7e17df7-1536-4762-9dda-37dc77e02963-1757601817078] = [groups:][instances:]
+  element_loading_requirement_container_identifier = 19ed15ba-933a-4cf3-ba0a-5be7b4889e7a-1757597111103
+  [loading_requirement_container_meta:19ed15ba-933a-4cf3-ba0a-5be7b4889e7a-1757597111103] = [groups:][instances:]
   enable_parallax = false
   parallax_intensity_v2 = 0.5
   invert_parallax = false

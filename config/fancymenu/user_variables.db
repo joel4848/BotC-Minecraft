@@ -7,12 +7,6 @@ variable {
 }
 
 variable {
-  name = new_highest_vote_tally
-  value = 5
-  reset_on_launch = false
-}
-
-variable {
   name = player_11_colour_suffix
   value = %#%
   reset_on_launch = false
@@ -31,14 +25,8 @@ variable {
 }
 
 variable {
-  name = player_11_colour
-  value = &8
-  reset_on_launch = false
-}
-
-variable {
   name = player_2_username
-  value = p2
+  value =  ‌
   reset_on_launch = false
 }
 
@@ -49,56 +37,14 @@ variable {
 }
 
 variable {
-  name = player_10_colour
-  value = &8
-  reset_on_launch = false
-}
-
-variable {
-  name = player_12_colour
-  value = &8
-  reset_on_launch = false
-}
-
-variable {
-  name = player_13_colour
-  value = &8
-  reset_on_launch = false
-}
-
-variable {
-  name = player_14_colour
-  value = &8
-  reset_on_launch = false
-}
-
-variable {
-  name = player_15_colour
-  value = &8
-  reset_on_launch = false
-}
-
-variable {
-  name = player_16_colour
-  value = &8
+  name = player_2_role_type
+  value = Townsfolk
   reset_on_launch = false
 }
 
 variable {
   name = timer_seconds_custom
-  value = 3
-  reset_on_launch = false
-}
-
-variable {
-  name = banshee_username_extract
-  value = 
-  reset_on_launch = false
-}
-
-variable {
-  name = lock_to_seats
-  value = false
+  value = 1
   reset_on_launch = false
 }
 
@@ -109,8 +55,26 @@ variable {
 }
 
 variable {
-  name = bureaucrat_chosen
-  value = ‌
+  name = player_9_role_type
+  value = Townsfolk
+  reset_on_launch = false
+}
+
+variable {
+  name = player_11_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_6_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_13_role_type
+  value = Townsfolk
   reset_on_launch = false
 }
 
@@ -127,26 +91,8 @@ variable {
 }
 
 variable {
-  name = voudon_enabled
-  value = false
-  reset_on_launch = false
-}
-
-variable {
-  name = banshee_change
-  value = false
-  reset_on_launch = false
-}
-
-variable {
-  name = player_8_colour_suffix
-  value = %#%
-  reset_on_launch = false
-}
-
-variable {
-  name = player_12_colour_suffix
-  value = %#%
+  name = player_10_role
+  value = 
   reset_on_launch = false
 }
 
@@ -164,19 +110,7 @@ variable {
 
 variable {
   name = player_8_colour
-  value = &8
-  reset_on_launch = false
-}
-
-variable {
-  name = test
-  value = "joel4848"
-  reset_on_launch = false
-}
-
-variable {
-  name = 59
-  value = 59
+  value = &f
   reset_on_launch = false
 }
 
@@ -187,20 +121,8 @@ variable {
 }
 
 variable {
-  name = player_10_colour_suffix
-  value = %#%
-  reset_on_launch = false
-}
-
-variable {
-  name = player_3_colour_suffix
-  value = %#%
-  reset_on_launch = false
-}
-
-variable {
-  name = -5
-  value = 0
+  name = player_12_role_type
+  value = Townsfolk
   reset_on_launch = false
 }
 
@@ -212,13 +134,13 @@ variable {
 
 variable {
   name = player_3_username
-  value = p3
+  value =  ‌
   reset_on_launch = false
 }
 
 variable {
   name = player_7_username
-  value = p7
+  value =  ‌
   reset_on_launch = false
 }
 
@@ -229,8 +151,8 @@ variable {
 }
 
 variable {
-  name = player_count
-  value = 6
+  name = player_8_role_type
+  value = Townsfolk
   reset_on_launch = false
 }
 
@@ -241,20 +163,8 @@ variable {
 }
 
 variable {
-  name = player_15_colour_suffix
-  value = %#%
-  reset_on_launch = false
-}
-
-variable {
-  name = reassign_seat
-  value = 
-  reset_on_launch = false
-}
-
-variable {
   name = player_4_colour
-  value = &a
+  value = &f
   reset_on_launch = false
 }
 
@@ -265,26 +175,44 @@ variable {
 }
 
 variable {
-  name = thief_change
-  value = true
+  name = player_4_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_1_role_type
+  value = Townsfolk
   reset_on_launch = false
 }
 
 variable {
   name = player_6_colour
-  value = &a
+  value = &f
   reset_on_launch = false
 }
 
 variable {
   name = timer_minutes_custom
-  value = 9
+  value = 
   reset_on_launch = false
 }
 
 variable {
   name = player_2_colour
-  value = &a
+  value = &f
+  reset_on_launch = false
+}
+
+variable {
+  name = player__role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_7_role
+  value = 
   reset_on_launch = false
 }
 
@@ -295,62 +223,32 @@ variable {
 }
 
 variable {
+  name = player_14_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_4_role_type
+  value = Townsfolk
+  reset_on_launch = false
+}
+
+variable {
   name = reassign_username
   value = 
   reset_on_launch = false
 }
 
 variable {
-  name = player_13_username
-  value =  ‌
-  reset_on_launch = false
-}
-
-variable {
-  name = bureaucrat_chosen_temp
+  name = player_13_role
   value = 
   reset_on_launch = false
 }
 
 variable {
-  name = player_10_username
-  value =  ‌
-  reset_on_launch = false
-}
-
-variable {
-  name = kill_revive_multiple
-  value = Disabled
-  reset_on_launch = false
-}
-
-variable {
-  name = fm_colours_on
-  value = 1
-  reset_on_launch = false
-}
-
-variable {
-  name = player_14_colour_suffix
-  value = %#%
-  reset_on_launch = false
-}
-
-variable {
-  name = bureaucrat_change
-  value = true
-  reset_on_launch = false
-}
-
-variable {
-  name = player_6_colour_suffix
-  value = %#%
-  reset_on_launch = false
-}
-
-variable {
   name = player_6_username
-  value = p6
+  value =  ‌
   reset_on_launch = false
 }
 
@@ -362,13 +260,13 @@ variable {
 
 variable {
   name = player_1_username
-  value = p1
+  value =  ‌
   reset_on_launch = false
 }
 
 variable {
-  name = 70
-  value = 59
+  name = player_7_role_type
+  value = Townsfolk
   reset_on_launch = false
 }
 
@@ -381,6 +279,12 @@ variable {
 variable {
   name = player_9_username
   value =  ‌
+  reset_on_launch = false
+}
+
+variable {
+  name = player_15_role_type
+  value = Townsfolk
   reset_on_launch = false
 }
 
@@ -404,7 +308,25 @@ variable {
 
 variable {
   name = player_9_colour
-  value = &8
+  value = &f
+  reset_on_launch = false
+}
+
+variable {
+  name = player_8_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_10_role_type
+  value = Townsfolk
+  reset_on_launch = false
+}
+
+variable {
+  name = player_5_role
+  value = 
   reset_on_launch = false
 }
 
@@ -416,7 +338,7 @@ variable {
 
 variable {
   name = player_4_username
-  value = p4
+  value =  ‌
   reset_on_launch = false
 }
 
@@ -457,20 +379,8 @@ variable {
 }
 
 variable {
-  name = player_5_colour_suffix
-  value = %#%
-  reset_on_launch = false
-}
-
-variable {
   name = player_1_colour
-  value = &a
-  reset_on_launch = false
-}
-
-variable {
-  name = player_15_username
-  value =  ‌
+  value = &f
   reset_on_launch = false
 }
 
@@ -487,14 +397,8 @@ variable {
 }
 
 variable {
-  name = 80
-  value = 59
-  reset_on_launch = false
-}
-
-variable {
   name = player_5_colour
-  value = &a
+  value = &f
   reset_on_launch = false
 }
 
@@ -505,8 +409,314 @@ variable {
 }
 
 variable {
+  name = lock_player_count_slider
+  value = false
+  reset_on_launch = false
+}
+
+variable {
+  name = new_highest_vote_tally
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_11_colour
+  value = &f
+  reset_on_launch = false
+}
+
+variable {
+  name = player_1_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_10_colour
+  value = &f
+  reset_on_launch = false
+}
+
+variable {
+  name = player_12_colour
+  value = &f
+  reset_on_launch = false
+}
+
+variable {
+  name = player_16_role_type
+  value = Townsfolk
+  reset_on_launch = false
+}
+
+variable {
+  name = player_13_colour
+  value = &f
+  reset_on_launch = false
+}
+
+variable {
+  name = player_14_colour
+  value = &f
+  reset_on_launch = false
+}
+
+variable {
+  name = player_15_colour
+  value = &f
+  reset_on_launch = false
+}
+
+variable {
+  name = player_16_colour
+  value = &f
+  reset_on_launch = false
+}
+
+variable {
+  name = banshee_username_extract
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = lock_to_seats
+  value = false
+  reset_on_launch = false
+}
+
+variable {
+  name = player_16_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = bureaucrat_chosen
+  value = ‌
+  reset_on_launch = false
+}
+
+variable {
+  name = voudon_enabled
+  value = false
+  reset_on_launch = false
+}
+
+variable {
+  name = player_2_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = banshee_change
+  value = false
+  reset_on_launch = false
+}
+
+variable {
+  name = player_8_colour_suffix
+  value = %#%
+  reset_on_launch = false
+}
+
+variable {
+  name = player_12_colour_suffix
+  value = %#%
+  reset_on_launch = false
+}
+
+variable {
+  name = test
+  value = hello
+  reset_on_launch = false
+}
+
+variable {
+  name = 59
+  value = 59
+  reset_on_launch = false
+}
+
+variable {
+  name = player_5_role_type
+  value = Townsfolk
+  reset_on_launch = false
+}
+
+variable {
+  name = player_10_colour_suffix
+  value = %#%
+  reset_on_launch = false
+}
+
+variable {
+  name = player_3_colour_suffix
+  value = %#%
+  reset_on_launch = false
+}
+
+variable {
+  name = -5
+  value = 0
+  reset_on_launch = false
+}
+
+variable {
+  name = player_count
+  value = 11
+  reset_on_launch = false
+}
+
+variable {
+  name = player_15_colour_suffix
+  value = %#%
+  reset_on_launch = false
+}
+
+variable {
+  name = reassign_seat
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = thief_change
+  value = true
+  reset_on_launch = false
+}
+
+variable {
+  name = player__role_type
+  value = Townsfolk
+  reset_on_launch = false
+}
+
+variable {
+  name = player_13_username
+  value =  ‌
+  reset_on_launch = false
+}
+
+variable {
+  name = player_11_role_type
+  value = Townsfolk
+  reset_on_launch = false
+}
+
+variable {
+  name = bureaucrat_chosen_temp
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_10_username
+  value =  ‌
+  reset_on_launch = false
+}
+
+variable {
+  name = kill_revive_multiple
+  value = Enabled
+  reset_on_launch = false
+}
+
+variable {
+  name = fm_colours_on
+  value = 1
+  reset_on_launch = false
+}
+
+variable {
+  name = player_14_colour_suffix
+  value = %#%
+  reset_on_launch = false
+}
+
+variable {
+  name = bureaucrat_change
+  value = true
+  reset_on_launch = false
+}
+
+variable {
+  name = player_6_colour_suffix
+  value = %#%
+  reset_on_launch = false
+}
+
+variable {
+  name = town_name
+  value = San Joelsé
+  reset_on_launch = false
+}
+
+variable {
+  name = player_9_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = 70
+  value = 59
+  reset_on_launch = false
+}
+
+variable {
+  name = player_3_role_type
+  value = Townsfolk
+  reset_on_launch = false
+}
+
+variable {
+  name = player_3_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_5_colour_suffix
+  value = %#%
+  reset_on_launch = false
+}
+
+variable {
+  name = player_14_role_type
+  value = Townsfolk
+  reset_on_launch = false
+}
+
+variable {
+  name = player_15_username
+  value =  ‌
+  reset_on_launch = false
+}
+
+variable {
+  name = 80
+  value = 59
+  reset_on_launch = false
+}
+
+variable {
+  name = new_town_name
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_12_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
   name = player_3_colour
-  value = &a
+  value = &f
   reset_on_launch = false
 }
 
@@ -518,19 +728,25 @@ variable {
 
 variable {
   name = player_7_colour
-  value = &a
+  value = &f
   reset_on_launch = false
 }
 
 variable {
   name = player_5_username
-  value = p5
+  value =  ‌
   reset_on_launch = false
 }
 
 variable {
-  name = lock_player_count_slider
-  value = false
+  name = player_15_role
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = player_6_role_type
+  value = Townsfolk
   reset_on_launch = false
 }
 
