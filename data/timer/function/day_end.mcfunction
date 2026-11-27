@@ -15,7 +15,7 @@ schedule function timer:discussion_end_bell 10t append
 schedule function timer:discussion_end_bell 60t append
 schedule function timer:discussion_end_bell 70t append
 title @a title {"text":"Go to bed!","bold":true,"color":"blue"}
-title @a subtitle [{"text":"Night falls in ","color":"blue"},{"nbt":"front_text.messages[2]","block":"168 107 29","interpret":true,"color":"blue","italic":true},{"text":"...","color":"blue"}]
+title @a subtitle [{"text":"Night falls in ","color":"blue"},{"nbt":"town_name","storage":"minecraft:joelbotc","color":"blue","italic":true},{"text":"...","color":"blue"}]
 scoreboard players set TimerEntity TimerPaused 1
 function timer:hide_bossbar
 
@@ -48,6 +48,10 @@ scoreboard players set #is_nighttime temp 1
 # Remove ST glowing effect (regardless of whether option enabled in Setup)
 
 effect clear @a[scores={Storyteller=1}] glowing
+
+# Clear old role papers if this is a new game
+
+execute unless score #compasses_given temp matches 1 run clear @a paper[custom_data={role_paper:1}]
 
 # Give compasses if not already given, then mark as given
 

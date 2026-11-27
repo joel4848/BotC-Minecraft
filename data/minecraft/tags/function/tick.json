@@ -1,6 +1,10 @@
 {
   "values": [
     {
+      "id": "setup:spectator/tick",
+      "required": true
+    },
+    {
       "id": "players:dead_alive_events",
       "required": false
     },
@@ -10,6 +14,10 @@
     },
     {
       "id": "buildings:voice_group_tick",
+      "required": false
+    },
+    {
+      "id": "buildings:discussion_room_occupation/detection_tick",
       "required": false
     }
   ]

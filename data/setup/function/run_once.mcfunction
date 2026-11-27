@@ -54,10 +54,17 @@ scoreboard objectives add InHouse dummy
 scoreboard objectives add InHouseShown dummy "In House"
 scoreboard objectives add psychopath_axe_cooldown dummy
 scoreboard objectives add slayer_arrow_cooldown dummy
-scoreboard objectives add InCemetary dummy
 scoreboard objectives add tempHealth dummy
-scoreboard objectives add InCrematorium dummy
 scoreboard objectives add SeatSwapped dummy
+scoreboard objectives add InClocktower dummy
+scoreboard objectives add InNightclub dummy
+scoreboard objectives add InTavern dummy
+scoreboard objectives add InBlacksmith dummy
+scoreboard objectives add InLibrary dummy
+scoreboard objectives add InPumpkin dummy
+scoreboard objectives add InCrematorium dummy
+scoreboard objectives add InCemetary dummy
+
 # scoreboard objectives add  dummy
 # scoreboard objectives add  dummy
 
@@ -112,6 +119,12 @@ team add Psychopath
 team modify Psychopath color dark_red
 team modify Storyteller nametagVisibility never
 team modify Storyteller collisionRule pushOtherTeams
+team add Spectator
+team modify Spectator color dark_gray
+team modify Spectator prefix "[spec] "
+team modify Spectator collisionRule never
+team modify Spectator nametagVisibility never
+scoreboard objectives add become_spectator trigger
 
 # Creates bossbar
 

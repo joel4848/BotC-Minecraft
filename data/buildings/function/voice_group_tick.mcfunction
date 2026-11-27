@@ -12,6 +12,7 @@ execute as @e[type=marker,tag=discussion_room_entrance_nightclub] at @s run exec
 execute as @e[type=marker,tag=discussion_room_entrance_tavern] at @s run execute as @a[distance=..1] run voicechat join "Tavern"
 execute as @e[type=marker,tag=discussion_room_entrance_blacksmith] at @s run execute as @a[distance=..1] run voicechat join "Blacksmith"
 execute as @e[type=marker,tag=discussion_room_entrance_library] at @s run execute as @a[distance=..1] run voicechat join "Library"
+execute as @e[type=marker,tag=discussion_room_entrance_pumpkin] at @s run execute as @a[distance=..1] run voicechat join "Pumpkin"
 
 # Discussion room leave
 
@@ -22,42 +23,7 @@ execute as @e[type=marker,tag=discussion_room_exit_nightclub] at @s run execute 
 execute as @e[type=marker,tag=discussion_room_exit_tavern] at @s run execute as @a[distance=..1] run voicechat leave
 execute as @e[type=marker,tag=discussion_room_exit_blacksmith] at @s run execute as @a[distance=..1] run voicechat leave
 execute as @e[type=marker,tag=discussion_room_exit_library] at @s run execute as @a[distance=..1] run voicechat leave
-
-# Trigger/stop ghost swing animation
-
-# Trigger
-
-execute as @e[type=marker,tag=discussion_room_entrance_cemetary] at @s run execute as @a[distance=..1] run scoreboard players set @s InCemetary 1
-scoreboard players set #cemetary_occupied temp 0
-execute unless score #cemetary_occupied temp matches 1 run execute as @a[scores={InCemetary=1}] run scoreboard players set #cemetary_occupied temp 1
-execute unless score #ghost_loop_running temp matches 1 run execute if score #cemetary_occupied temp matches 1 run tag @e[type=block_display,tag=ghost_swing_root] remove animation_pause
-execute unless score #ghost_loop_running temp matches 1 run execute if score #cemetary_occupied temp matches 1 run schedule function ghost_swing:k/default/keyframe_0 5t
-execute unless score #ghost_loop_running temp matches 1 run execute if score #cemetary_occupied temp matches 1 run scoreboard players set #ghost_loop_running temp 1
-
-# Stop
-
-execute as @e[type=marker,tag=discussion_room_exit_cemetary] at @s run execute as @a[distance=..1] run scoreboard players set @s InCemetary 0
-scoreboard players set #cemetary_occupied temp 0
-execute unless score #cemetary_occupied temp matches 1 run execute as @a[scores={InCemetary=1}] run scoreboard players set #cemetary_occupied temp 1
-execute if score #cemetary_occupied temp matches 0 run tag @e[type=block_display,tag=ghost_swing_root] add animation_pause
-execute if score #cemetary_occupied temp matches 0 run scoreboard players set #ghost_loop_running temp 0
-
-# Trigger/stop crematorium crusher/conveyor animations
-
-# Trigger
-
-execute as @e[type=marker,tag=discussion_room_entrance_crematorium] at @s run execute as @a[distance=..1] run scoreboard players set @s InCrematorium 1
-scoreboard players set #crematorium_occupied temp 0
-execute unless score #crematorium_occupied temp matches 1 run execute as @a[scores={InCrematorium=1}] run scoreboard players set #crematorium_occupied temp 1
-execute unless score #crematorium_running temp matches 1 run execute if score #crematorium_occupied temp matches 1 run function buildings:crematorium/start
-
-
-# Stop
-
-execute as @e[type=marker,tag=discussion_room_exit_crematorium] at @s run execute as @a[distance=..1] run scoreboard players set @s InCrematorium 0
-scoreboard players set #crematorium_occupied temp 0
-execute unless score #crematorium_occupied temp matches 1 run execute as @a[scores={InCrematorium=1}] run scoreboard players set #crematorium_occupied temp 1
-execute if score #crematorium_running temp matches 1 run execute if score #crematorium_occupied temp matches 0 run function buildings:crematorium/stop
+execute as @e[type=marker,tag=discussion_room_exit_pumpkin] at @s run execute as @a[distance=..1] run voicechat leave
 
 #####################################
 # Town Square                       #
@@ -155,6 +121,25 @@ scoreboard players display numberformat @a[scores={Player=-16,InHouse=1}] InHous
 execute unless entity @a[scores={Player=..0,InHouse=0}] unless score #all_in_houses temp matches 1 run scoreboard players set #all_in_houses temp 1 
 
 execute if score #all_in_houses temp matches 1 unless score #in_house_sb_removed temp matches 1 run function buildings:all_in_houses
+
+# Give role
+
+execute unless score @a[scores={Player=-1}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house1] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p1_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-2}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house2] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p2_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-3}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house3] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p3_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-4}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house4] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p4_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-5}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house5] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p5_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-6}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house6] at @s run execute as @a[distance=..1.5] run function setup:give_player_roles/give_p6_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-7}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house7] at @s run execute as @a[distance=..1.5] run function setup:give_player_roles/give_p7_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-8}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house8] at @s run execute as @a[distance=..1.5] run function setup:give_player_roles/give_p8_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-9}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house9] at @s run execute as @a[distance=..1.5] run function setup:give_player_roles/give_p9_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-10}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house10] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p10_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-11}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house11] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p11_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-12}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house12] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p12_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-13}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house13] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p13_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-14}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house14] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p14_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-15}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house15] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p15_role with storage minecraft:joelbotc
+execute unless score @a[scores={Player=-16}, limit=1] GivenRole matches 1 run execute as @e[type=marker,tag=house16] at @s run execute as @a[distance=..1] run function setup:give_player_roles/give_p16_role with storage minecraft:joelbotc
 
 # House leave
 
